@@ -19,14 +19,19 @@
 ## In one minute
 
 - **Use your WashU-managed GitHub account** (the one that signs in with your WashU Key). A personal GitHub account isn't covered by WashU's agreements, even if it uses your @wustl.edu email.
-- **Copilot isn't approved for PHI or confidential data.** Keep it out of your prompts and your repositories.
+- **Copilot isn't approved for PHI or confidential data.** Keep it out of your prompts and your repositories. Check [ai.wustl.edu](https://ai.wustl.edu/) for current approvals.
+- **Use the minimum data needed, and delete chats when you're done.**
 - **Inline code completions are unlimited. Chat and agents use AI credits**, so the model you pick and how much context you send decide how far your credits go.
 
 ## Plans and AI credits
 
 Since June 2026, Copilot Business and Enterprise use **GitHub AI credits** instead of request counts.
 
-| Plan | Price | AI credits per user, per month | Best for |
+> [!NOTE]
+> The prices and credit amounts below are **GitHub's list prices**, for context. WashU's pricing, plans, and
+> eligibility can differ; **[ai.wustl.edu](https://ai.wustl.edu/)** and [GitHub at WashU](https://it.washu.edu/github/) are the authority.
+
+| Plan | GitHub list price | AI credits per user, per month | Best for |
 |---|---|---|---|
 | **Copilot Business** | $19 per user per month | 1,900 | Everyday coding help in your editor |
 | **Copilot Enterprise** (WashU lists it as *Premium*) | $39 per user per month | 3,900 | Heavy use of chat, agents, or higher-cost models |
@@ -93,6 +98,11 @@ about. Questions in a space use AI credits.
 
 **Content exclusion** (Business and Enterprise) stops Copilot from using chosen files. It isn't a security boundary,
 and third-party MCP servers may not respect it, so **keep sensitive files out of the repository** in the first place.
+
+## Two data habits
+
+- **Use the minimum data needed.** Give the tool only the files, rows, and fields the task requires, especially for anything you want to protect. Smaller is safer, and usually gives better answers.
+- **Delete chats when you're done.** Clear Copilot Chat sessions you no longer need, and don't keep conversations or transcripts with sensitive context longer than you need them.
 
 ## Use agents carefully
 
