@@ -126,4 +126,4 @@ and third-party MCP servers may not respect it, so **keep sensitive files out of
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-Not affiliated with or endorsed by GitHub. Read-only; issues and pull requests aren't monitored.</sub></p>
+Not affiliated with or endorsed by GitHub. Read-only. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
